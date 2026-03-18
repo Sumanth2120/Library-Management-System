@@ -1,0 +1,21 @@
+<hibernate-configuration>
+    <session-factory>
+        <!-- Database connection settings -->
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/Library_Management</property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">2120</property>
+        <property name="hibernate.hbm2ddl.auto">create</property>
+
+        <!-- SQL dialect -->
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQL55Dialect</property>
+    	<property name="hibernate.hbm2ddl.auto">update</property>
+    	
+        <mapping class="com.LibraryManagement.Library.Operartion.Model.Rackinfo"/>
+        <mapping class="com.LibraryManagement.Library.Operartion.Model.AddStudent"/>
+        
+        <mapping class="com.LibraryManagement.Library.Operartion.Model.BookInfo"/>
+		<mapping class="com.LibraryManagement.Library.Operartion.Model.AddBook"/>
+        
+    </session-factory>
+</hibernate-configuration>
